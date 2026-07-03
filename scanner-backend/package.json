@@ -1,0 +1,18 @@
+{
+  "name": "scanner-backend",
+  "version": "1.0.0",
+  "description": "Backend для приёма данных от веб-версии сканера Data Matrix и записи их в PostgreSQL (Railway)",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0",
+    "cors": "^2.8.5"
+  }
+}
